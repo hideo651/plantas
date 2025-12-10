@@ -1,0 +1,44 @@
+.header {
+  padding: 16px 0 16px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  width: 123px;
+  height: 35px;
+}
+
+.links ul {
+  display: flex;
+  gap: 20px;
+}
+
+.links ul li a {
+  color: black;
+  position: relative;
+}
+
+.links ul li a::after {
+  content: "";
+  position: absolute;
+  display: block;
+  background: black;
+  width: 0;
+  height: 2px;
+  transition: 0.2s;
+}
+
+.links ul li a:hover::after {
+  width: 100%;
+}
+
+.icons {
+  display: flex;
+  gap: 20px;
+}
+
+.icons li {
+  cursor: pointer;
+}

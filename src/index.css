@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Belleza&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  color: var(--color-3);
+  --type-firts: Helvetica, Arial, sans-serif;
+  --type-second: "Spectral", Georgia;
+  font-family: "DM Sans";
+  font-size: 0.875rem;
+  background: var(--color-1);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0px;
+}
+
+p {
+  margin: 0px;
+  font-size: 1rem;
+  font-weight: 400;
+}
+label {
+  font-weight: 500;
+}
+a {
+  text-decoration: none;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+ul,
+li {
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pNormal {
+  font-size: 1rem;
+}
+
+.pMedium {
+  font-size: 1.5rem;
+}

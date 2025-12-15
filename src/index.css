@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Belleza&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Belleza&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lora:ital,wght@0,400..700;1,400..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
 
 * {
   box-sizing: border-box;
@@ -11,7 +11,7 @@ body {
   color: var(--color-3);
   --type-firts: Helvetica, Arial, sans-serif;
   --type-second: "Spectral", Georgia;
-  font-family: "DM Sans";
+  font-family: "Nunito Sans";
   font-size: 0.875rem;
   background: var(--color-1);
 }
@@ -44,6 +44,12 @@ li {
   margin: 0px;
 }
 
+button {
+  font-family: "Nunito Sans";
+  font-size: 1rem;
+  cursor: pointer;
+}
+
 .container {
   max-width: 1200px;
   margin: 0 auto;
@@ -55,4 +61,17 @@ li {
 
 .pMedium {
   font-size: 1.5rem;
+}
+
+.btnBlack {
+  border: none;
+  color: #fff;
+  background: black;
+  padding: 8px 16px 8px 16px;
+  border-radius: 38px;
+  transition: 0.2s;
+}
+
+.btnBlack:hover {
+  background: #2c2c2c;
 }
